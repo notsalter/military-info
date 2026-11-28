@@ -64,4 +64,4 @@ The Playwright suite in `tests/browser/reader.spec.js` intercepts feed requests 
 
 Repository safety tests check known hostile paths and selected workflow patterns. They cannot establish that a computer was uncompromised or that credentials were rotated. Fixture-based browser QA and deployed-origin live-feed checks answer different questions; do not publish a result until that check ran.
 
-See [setup](../SETUP_INSTRUCTIONS.md) for the actual npm commands and [security status](SECURITY.md) for the unresolved incident. Production does not include an invented offline news database. Existing cached snippets and bookmarks can remain readable after a network failure once the app is loaded; there is no service-worker installation or guaranteed offline app launch.
+See [setup](SETUP.md) for the actual npm commands and [security status](SECURITY.md) for the unresolved incident. Production does not include an invented offline news database. Existing cached snippets and bookmarks can remain readable after a network failure once the app is loaded; there is no service-worker installation or guaranteed offline app launch.
