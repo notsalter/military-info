@@ -1,0 +1,32 @@
+name: Feature request
+description: Propose a change to the reader, its sources, or its limits
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the reader's behaviour today and who it inconveniences.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+
+  - type: textarea
+    id: limits
+    attributes:
+      label: Effect on the project's limits
+      description: |
+        The project stays keyless by default, keeps previews at 250 characters, reads only registered publisher feeds, and does not scrape article pages, proxy arbitrary URLs, or run a database. Say how the proposal fits, or what it would change.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
