@@ -4,9 +4,9 @@
 
 [![Verify](https://github.com/notsalter/military-info/actions/workflows/verify.yml/badge.svg)](https://github.com/notsalter/military-info/actions/workflows/verify.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Node 22.12+](https://img.shields.io/badge/node-22.12%2B-339933.svg)](SETUP_INSTRUCTIONS.md)
+[![Node 22.12+](https://img.shields.io/badge/node-22.12%2B-339933.svg)](docs/SETUP.md)
 
-**[Open the live reader](https://military-info.vercel.app)** · [Article links and previews](docs/ARTICLE_SHARING.md) · [Documentation](docs/INDEX.md)
+**[Open the live reader](https://military-info.vercel.app)** · [Article links and previews](docs/ARTICLE_SHARING.md) · [Documentation](docs/README.md)
 
 ![The Military Info reader showing a grid of defense headlines](docs/assets/reader.webp)
 
@@ -44,7 +44,7 @@ npm ci --ignore-scripts
 npm run dev
 ```
 
-Open the URL printed by Vite. No `.env` file and no key are required. Local Vite serves the UI without the Vercel functions, so the client falls back to keyless rss2json and direct XML where publisher CORS allows, and availability depends on those services. Vercel should use Node.js **24.x**. See [setup and deployment](SETUP_INSTRUCTIONS.md) for builds and the existing Vercel Git integration.
+Open the URL printed by Vite. No `.env` file and no key are required. Local Vite serves the UI without the Vercel functions, so the client falls back to keyless rss2json and direct XML where publisher CORS allows, and availability depends on those services. Vercel should use Node.js **24.x**. See [setup and deployment](docs/SETUP.md) for builds and the existing Vercel Git integration.
 
 ## Tests
 
@@ -67,12 +67,12 @@ In deployed keyless mode Vercel fetches feeds from its own servers, while local 
 
 | Document | Contents |
 | --- | --- |
-| [Setup and deployment](SETUP_INSTRUCTIONS.md) | Node requirements, commands, troubleshooting, Vercel project |
-| [Technical reference](docs/TECHNICAL_DOCS.md) | Client data flow, normalization, caching, request limits |
+| [Setup and deployment](docs/SETUP.md) | Node requirements, commands, troubleshooting, Vercel project |
+| [Technical reference](docs/TECHNICAL.md) | Client data flow, normalization, caching, request limits |
 | [Article links and previews](docs/ARTICLE_SHARING.md) | Share URL format, metadata, image policy, link lifetime |
 | [Threat model](docs/THREAT_MODEL.md) | Feed boundaries, tested controls, residual risks |
 | [Security status](docs/SECURITY.md) | Containment record and unresolved historical exposure |
-| [Documentation index](docs/INDEX.md) | Full map of the repository |
+| [Documentation index](docs/README.md) | Every document in the repository |
 
 ## Limits
 

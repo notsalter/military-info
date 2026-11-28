@@ -4,7 +4,7 @@ Report bugs with the tested revision, URL, reproduction steps, and expected and 
 
 ## Development
 
-Read [Setup and deployment](SETUP_INSTRUCTIONS.md) for the Node requirement and commands, and [Security status](docs/SECURITY.md) before using an older checkout. Work in a focused branch. Install the locked dependencies without lifecycle scripts; no `.env` file is needed.
+Read [Setup and deployment](docs/SETUP.md) for the Node requirement and commands, and [Security status](docs/SECURITY.md) before using an older checkout. Work in a focused branch. Install the locked dependencies without lifecycle scripts; no `.env` file is needed.
 
 For each behavior change, add a regression test, observe its expected failure, then implement and rerun it. Keep test-only headlines visibly labeled and block external requests in browser fixtures. Do not add invented news or timestamps to production behavior. Preserve the 250-character snippet policy and publisher links; never embed provider keys in source or `VITE_*` settings.
 

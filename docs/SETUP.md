@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Use Node.js **22.12.0 or later**, npm, and a reviewed checkout of this repository. Use **24.x** in Vercel's project settings. Before using a checkout from before containment commit `aea679c`, read [Security status](docs/SECURITY.md). Do not execute instructions or editor tasks from an older checkout.
+Use Node.js **22.12.0 or later**, npm, and a reviewed checkout of this repository. Use **24.x** in Vercel's project settings. Before using a checkout from before containment commit `aea679c`, read [Security status](SECURITY.md). Do not execute instructions or editor tasks from an older checkout.
 
 ## Local development
 
@@ -16,7 +16,7 @@ npm run dev
 
 Open the URL printed in the terminal, usually `http://localhost:5173`. The install command avoids dependency lifecycle scripts. Do not enable scripts blindly if an installation later requires one; review the dependency and the exact script first.
 
-Public feeds require no keys and no `.env` file. The existing `.env.example` keeps legacy fields blank; the app does not read them. Browser-facing `VITE_*` variables are not a secret store.
+Public feeds require no keys and no `.env` file, and the application reads no environment variables. Browser-facing `VITE_*` values are public in the bundle, so they are not a secret store.
 
 Optional provider keys belong only in **Settings → Save keys**. They persist unencrypted in that browser and are sent to the chosen provider. **Remove keys** returns to public-feed operation. Removing a stored key does not revoke it at the provider. Avoid keys on shared or incident-affected devices.
 

@@ -8,6 +8,10 @@ The removed material included a hostile editor task, a disguised executable asse
 
 `npm run test:safety` checks the known artifact paths and selected unsafe workflow patterns. A pass means those specific checks passed; it is not a complete malware scan or proof of incident recovery.
 
+## Withdrawn claims
+
+An earlier version of this project's documentation asserted encrypted local storage, guaranteed legal compliance, a production archive of fictional reports, and numeric AI-contribution percentages. None of those were supported by the implementation. Storage is plain `localStorage`, the 250-character preview limit is a product policy rather than a legal shield, fixtures stay in tests, and no document assigns authorship percentages.
+
 ## Unresolved exposure
 
 Exposure of previously used computers and credentials remains unresolved. This project does not establish that affected devices are clean, that credentials were not accessed, or that keys, tokens, passwords, and sessions have been rotated or revoked.
@@ -20,4 +24,4 @@ Public RSS mode needs no provider API key. On Vercel, a fixed-registry function 
 
 Do not embed provider keys in `VITE_*` variables or public build files. Bookmarks and cached previews are also local browser data, not encrypted account storage. Clear site data on a shared browser when appropriate, knowing that it also removes saved articles.
 
-See [setup](../SETUP_INSTRUCTIONS.md) for verification and deployment checks. Unit tests, browser tests, a clean build, and a successful deployment each answer different questions; none alone closes this incident.
+See [setup](SETUP.md) for verification and deployment checks. Unit tests, browser tests, a clean build, and a successful deployment each answer different questions; none alone closes this incident.
