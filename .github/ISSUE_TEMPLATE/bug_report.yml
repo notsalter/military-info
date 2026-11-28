@@ -1,0 +1,63 @@
+name: Bug report
+description: Something in the reader, a feed, or a share link behaves incorrectly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include provider keys, cookies, session tokens or full request logs. If you found a security problem, use Security → Report a vulnerability instead of this form.
+
+  - type: input
+    id: revision
+    attributes:
+      label: Where did you see it?
+      description: The live site, or a local checkout with its commit hash.
+      placeholder: https://military-info.vercel.app — or commit 32c4bc8
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Filter by ...
+        3. Click ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Include the article URL or share link if one is involved, and any console or CSP message.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Headlines, search, filters or sorting
+        - Saved articles or browser storage
+        - Share links or social previews
+        - A specific publisher feed
+        - Keyboard, screen reader or layout
+        - Build, tests or deployment
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: Firefox 132 on Windows 11, or Playwright Chromium 1200x800
